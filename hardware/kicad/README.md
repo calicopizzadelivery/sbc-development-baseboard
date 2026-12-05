@@ -271,7 +271,7 @@ the costs alone with the 2 mm cap, 99, the best on the signals (48 against
 61) and on +3V3 (9 against 13). Opening the rail layer to signal routing
 made FreeRouting drop the rails as connections (888 open at its first
 pass) and run out of time. The costs are the wrapper's defaults from
-ecad-standards 743d3a5 on; the cap stays at 2 mm, the margin is gone. The
+ecad-standards d284d03 on; the cap stays at 2 mm, the margin is gone. The
 six-layer board above was routed with them.
 
 The ICs' own layout rules, with sources, are in

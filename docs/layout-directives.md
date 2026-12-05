@@ -282,7 +282,7 @@ are the first things to refine by hand. The anchors are the second: they
 are the knobs.
 
 Since 2026-10-10 the placement is the owner's: the first hand pass in
-KiCad moved 133 of the 271 parts (commit c1628c5), and the standard's
+KiCad moved 133 of the 271 parts (commit 4a99ef6), and the standard's
 `tools/handplace.py` harvests every part's pose (x, y, rotation, side) off
 the saved board into `gen/hand_placement.py` (`HAND`, 254 parts, 84 on the
 bottom; standard section 2, item 4). `layout.py` merges `HAND` over
